@@ -1,0 +1,156 @@
+/* Reset & Fonts */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: #0d6efd;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+}
+.navbar .nav-links li {
+    margin-left: 2rem;
+}
+.navbar .nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.navbar .nav-links a:hover {
+    color: #ffdd57;
+}
+
+/* Hero Section */
+#hero {
+    height: 100vh;
+    background: linear-gradient(rgba(13, 110, 253, 0.7), rgba(13, 110, 253, 0.7)), url('https://source.unsplash.com/1600x900/?technology,web') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+}
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+.hero-content .btn {
+    padding: 0.8rem 2rem;
+    background: #ffdd57;
+    color: #333;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.hero-content .btn:hover {
+    background: #ffc107;
+}
+
+/* Features */
+#features {
+    padding: 4rem 2rem;
+    background: #f8f9fa;
+    text-align: center;
+}
+#features h2 {
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+.features-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+.feature-card {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    flex: 1 1 250px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+
+/* About */
+#about {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+/* Contact */
+#contact {
+    padding: 4rem 2rem;
+    background: #f8f9fa;
+    text-align: center;
+}
+#contact form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+#contact input, #contact textarea {
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+#contact button {
+    padding: 0.8rem;
+    border: none;
+    background: #0d6efd;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#contact button:hover {
+    background: #0056b3;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: #333;
+    color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .features-container {
+        flex-direction: column;
+    }
+    .navbar .nav-links {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
