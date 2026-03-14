@@ -1,72 +1,209 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Awesome Website</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aditya Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
-    <!-- Navbar -->
-    <nav class="navbar">
-        <div class="logo">MyWebsite</div>
-        <ul class="nav-links">
-            <li><a href="#hero">Home</a></li>
-            <li><a href="#features">Features</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
 
-    <!-- Hero Section -->
-    <section id="hero">
-        <div class="hero-content">
-            <h1>Welcome to My Awesome Website</h1>
-            <p>We create modern websites that are fast, beautiful, and responsive.</p>
-            <a href="#contact" class="btn">Get in Touch</a>
-        </div>
-    </section>
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">Aditya</div>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle">
+  <label for="nav-toggle" class="hamburger"><i class="fas fa-bars"></i></label>
+  <ul class="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button id="theme-toggle" class="theme-btn"><i class="fas fa-moon"></i></button>
+</nav>
 
-    <!-- Features Section -->
-    <section id="features">
-        <h2>Our Services</h2>
-        <div class="features-container">
-            <div class="feature-card">
-                <h3>Fast</h3>
-                <p>Optimized for speed and performance across all devices.</p>
-            </div>
-            <div class="feature-card">
-                <h3>Responsive</h3>
-                <p>Looks great on desktop, tablet, and mobile screens.</p>
-            </div>
-            <div class="feature-card">
-                <h3>Modern</h3>
-                <p>Clean and modern design that attracts visitors.</p>
-            </div>
-        </div>
-    </section>
+<!-- Hero -->
+<section id="hero">
+  <div class="hero-content">
+    <h1>Hello, I'm <span class="highlight">Aditya Dhital</span></h1>
+    <h2>I build <span id="typewriter"></span></h2>
+    <p>Computer Science student passionate about Web Development and Machine Learning projects.</p>
+    <div class="hero-buttons">
+      <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Hire Me</a>
+      <a href="resume.pdf" download class="btn btn-outline"><i class="fas fa-download"></i> Download Resume</a>
+    </div>
+  </div>
+</section>
 
-    <!-- About Section -->
-    <section id="about">
-        <h2>About Us</h2>
-        <p>We are a team of passionate developers and designers making the web beautiful and efficient.</p>
-    </section>
+<!-- Features -->
+<section id="features">
+<h2>Features</h2>
+<div class="features-container">
+  <div class="feature-card">
+    <i class="fas fa-bolt"></i>
+    <h3>Fast Websites</h3>
+    <p>Optimized modern web development.</p>
+  </div>
+  <div class="feature-card">
+    <i class="fas fa-mobile-alt"></i>
+    <h3>Responsive</h3>
+    <p>Looks perfect on every device.</p>
+  </div>
+  <div class="feature-card">
+    <i class="fas fa-palette"></i>
+    <h3>Modern Design</h3>
+    <p>Clean UI with smooth animations.</p>
+  </div>
+</div>
+</section>
 
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2>Contact Us</h2>
-        <form>
-            <input type="text" placeholder="Your Name" required>
-            <input type="email" placeholder="Your Email" required>
-            <textarea placeholder="Your Message" rows="5" required></textarea>
-            <button type="submit">Send Message</button>
-        </form>
-    </section>
+<!-- Projects -->
+<section id="projects">
+<h2>My Projects</h2>
+<div class="features-container">
+  <div class="feature-card">
+    <i class="fas fa-car"></i>
+    <h3>Vehicle Price Prediction</h3>
+    <p>Machine learning model predicting second-hand vehicle prices using Linear Regression.</p>
+  </div>
+  <div class="feature-card">
+    <i class="fas fa-bell"></i>
+    <h3>KMC Alert App</h3>
+    <p>Emergency alert Flutter application for Kathmandu city services.</p>
+  </div>
+  <div class="feature-card">
+    <i class="fas fa-globe"></i>
+    <h3>Portfolio Website</h3>
+    <p>Responsive portfolio website built using HTML, CSS, and JavaScript.</p>
+  </div>
+</div>
+</section>
 
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 MyWebsite. All rights reserved.</p>
-    </footer>
+<!-- Skills -->
+<section id="skills">
+<h2>My Skills</h2>
+<div class="skills-container">
+  <div class="skill"><p>HTML</p><div class="progress"><span style="width:90%"></span></div></div>
+  <div class="skill"><p>CSS</p><div class="progress"><span style="width:85%"></span></div></div>
+  <div class="skill"><p>JavaScript</p><div class="progress"><span style="width:75%"></span></div></div>
+  <div class="skill"><p>Machine Learning</p><div class="progress"><span style="width:70%"></span></div></div>
+</div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery">
+<h2>Project Gallery</h2>
+<div class="gallery">
+  <img src="https://picsum.photos/400?1" alt="Project Image 1">
+  <img src="https://picsum.photos/400?2" alt="Project Image 2">
+  <img src="https://picsum.photos/400?3" alt="Project Image 3">
+</div>
+</section>
+
+<!-- Testimonials -->
+<section id="testimonials">
+<h2>Testimonials</h2>
+<div class="testimonials-container">
+  <div class="testimonial-card">
+    <p>"Aditya built a simple and fast website for my small grocery shop in Kathmandu."</p>
+    <div class="stars">★★★★★</div>
+    <h4>Suman KC</h4>
+  </div>
+  <div class="testimonial-card">
+    <p>"He built this beautiful website for my cafe in just one week."</p>
+    <div class="stars">★★★★★</div>
+    <h4>Priya Lama</h4>
+  </div>
+  <div class="testimonial-card">
+    <p>"Perfect for my college project. The dark mode and animations are awesome."</p>
+    <div class="stars">★★★★★</div>
+    <h4>Rajesh Thapa</h4>
+  </div>
+</div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+<h2>Contact Me</h2>
+<div class="contact-container">
+  <div class="contact-info">
+    <h3>Let's Work Together</h3>
+    <p>If you have a project or idea, feel free to contact me.</p>
+    <p><i class="fas fa-envelope"></i> aditya@email.com</p>
+    <p><i class="fas fa-phone"></i> +977-98XXXXXXXX</p>
+    <p><i class="fas fa-map-marker-alt"></i> Kathmandu, Nepal</p>
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i class="fab fa-facebook"></i></a>
+    </div>
+  </div>
+
+  <form id="contact-form" class="contact-form">
+    <div class="input-group">
+      <i class="fas fa-user"></i>
+      <input type="text" name="name" placeholder="Your Name" required>
+    </div>
+    <div class="input-group">
+      <i class="fas fa-envelope"></i>
+      <input type="email" name="email" placeholder="Your Email" required>
+    </div>
+    <div class="input-group">
+      <i class="fas fa-comment"></i>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary">Send Message</button>
+  </form>
+</div>
+</section>
+
+<!-- Footer -->
+<footer>
+<p>© 2026 Aditya Portfolio</p>
+<p>Made with ❤️ in Nepal 🇳🇵</p>
+</footer>
+
+<!-- Scroll to Top -->
+<button id="scroll-top" class="scroll-top"><i class="fas fa-arrow-up"></i></button>
+
+<script>
+// Dark mode
+const toggle = document.getElementById('theme-toggle');
+toggle.addEventListener('click', () => {
+    document.body.classList.toggle('dark-mode');
+});
+
+// Typing animation
+const typewriter = document.getElementById('typewriter');
+const words = ["Portfolio","Projects","Websites"];
+let i=0,j=0,deleting=false;
+function type(){
+  let word=words[i];
+  typewriter.textContent = deleting ? word.substring(0,j--) : word.substring(0,j++);
+  if(!deleting && j===word.length){deleting=true; setTimeout(type,1200); return;}
+  if(deleting && j===0){deleting=false;i=(i+1)%words.length;}
+  setTimeout(type,80);
+}
+type();
+
+// Scroll to top
+const scrollBtn=document.getElementById('scroll-top');
+window.addEventListener('scroll',()=>{scrollBtn.style.display=window.scrollY>400?"block":"none";});
+scrollBtn.onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
+
+// Contact form
+document.getElementById("contact-form").addEventListener("submit", async function(e){
+  e.preventDefault();
+  const data={name:this.name.value,email:this.email.value,message:this.message.value};
+  const res=await fetch("http://localhost:5000/send-email",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)});
+  const result=await res.json();
+  if(result.success){alert("Message sent!"); this.reset();}else{alert("Error sending message");}
+});
+</script>
 </body>
 </html>
